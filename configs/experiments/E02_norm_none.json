@@ -1,0 +1,13 @@
+{
+  "experiment_id": "E02_norm_none",
+  "description": "Normalizasyon karşılaştırması: none",
+  "phase": "phase3",
+  "seeds": [
+    42
+  ],
+  "overrides": {
+    "data": {
+      "normalization": "none"
+    }
+  }
+}

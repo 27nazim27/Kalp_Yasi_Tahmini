@@ -1,0 +1,13 @@
+{
+  "experiment_id": "E06_sens_pacing_included",
+  "description": "Duyarlılık: tüm pacing kayıtları dahil",
+  "phase": "phase3",
+  "seeds": [
+    42
+  ],
+  "overrides": {
+    "data": {
+      "pacing_policy": "include_all"
+    }
+  }
+}

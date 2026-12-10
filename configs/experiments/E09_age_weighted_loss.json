@@ -1,0 +1,30 @@
+{
+  "experiment_id": "E09_age_weighted_loss",
+  "description": "E01 ile aynı; yalnız L1 loss yaş grubuna göre ağırlıklı (karekök dengeleme, α=0.5, ağırlıklar yalnız train_idx'ten). Protokol: reports/age_bias_analysis/deney_protokolu_E09_E10.md §2",
+  "phase": "phase4",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "overrides": {
+    "optim": {
+      "age_weighting": {
+        "bins": [
+          18,
+          30,
+          40,
+          50,
+          60,
+          70,
+          80,
+          90
+        ],
+        "alpha": 0.5,
+        "fit_on": "train_idx",
+        "normalize": "train_record_mean_1",
+        "batch_renormalize": false
+      }
+    }
+  }
+}

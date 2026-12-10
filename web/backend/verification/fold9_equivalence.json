@@ -1,0 +1,54 @@
+{
+  "fold": 9,
+  "fold10_used": false,
+  "n_records": 2104,
+  "device_web_inference": "cpu (float32)",
+  "A_computational_accuracy": {
+    "tolerance_years": 0.0001,
+    "primary_reference": "gpu_float32_tf32_off",
+    "max_abs_diff_years": {
+      "cpu_float64": {
+        "42": 1.1246275740006695e-05,
+        "123": 1.891715692181606e-05,
+        "2026": 7.696812645008322e-06
+      },
+      "gpu_float32_tf32_off": {
+        "42": 2.288818359375e-05,
+        "123": 2.47955322265625e-05,
+        "2026": 4.57763671875e-05
+      }
+    },
+    "passed": true
+  },
+  "B_historical_agreement": {
+    "tolerance_years": 0.02,
+    "per_seed": {
+      "42": {
+        "max_abs_diff": 0.01745321655273102,
+        "n_over_1e-3": 789,
+        "n": 2104
+      },
+      "123": {
+        "max_abs_diff": 0.011315991210935294,
+        "n_over_1e-3": 902,
+        "n": 2104
+      },
+      "2026": {
+        "max_abs_diff": 0.00849483032226317,
+        "n_over_1e-3": 919,
+        "n": 2104
+      }
+    },
+    "ensemble_vs_mean_of_recorded_max_abs_diff": 0.008353684488938029,
+    "passed": true,
+    "interpretation": "Birebir eşdeğerlik değildir. Kayıtlı tahminler eğitim sırasında GPU'da cuDNN TF32 açıkken ve 256'lık gruplarla üretilmiştir; fark bu tarihsel sayısal yoldan kaynaklanır. Web ön işlemesinin girdisi araştırma verisiyle bit düzeyinde aynıdır."
+  },
+  "passed": true,
+  "performance_cpu": {
+    "model_load_s": 10.12,
+    "records": 2104,
+    "total_s": 146.45,
+    "per_record_ms_incl_read_filter_3_models": 69.6,
+    "torch_threads": 12
+  }
+}

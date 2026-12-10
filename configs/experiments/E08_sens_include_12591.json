@@ -1,0 +1,13 @@
+{
+  "experiment_id": "E08_sens_include_12591",
+  "description": "Duyarlılık: 12591 (R4 sınırında geri alınan kayıt) train kapsamına dahil",
+  "phase": "phase3",
+  "seeds": [
+    42
+  ],
+  "overrides": {
+    "data": {
+      "excluded_ecg_ids": {}
+    }
+  }
+}

@@ -1,0 +1,18 @@
+# EKG Yaş Analizi backend — yalnız yerel açık kaynak paketler; harici API / bulut servisi yok.
+# Sanal ortam araştırma ortamını --system-site-packages ile paylaşır; aşağıdaki sürümler
+# araştırmanın kullandığı sürümlerle aynıdır (numpy/scipy/wfdb/pandas: requirements.txt, proje kökü).
+fastapi==0.136.1
+starlette==1.0.0
+uvicorn==0.24.0
+python-multipart==0.0.27
+pydantic==2.13.3
+numpy==1.26.4
+scipy==1.16.3
+pandas==2.3.3
+wfdb==5.3.0
+
+# Geliştirme / test (yalnız .venv içine kurulur)
+pytest==9.2.0
+httpx==0.28.1
+ruff==0.17.6
+mypy==2.4.1

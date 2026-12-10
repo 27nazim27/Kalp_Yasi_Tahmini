@@ -1,0 +1,13 @@
+{
+  "experiment_id": "E03_norm_global",
+  "description": "Normalizasyon karşılaştırması: global",
+  "phase": "phase3",
+  "seeds": [
+    42
+  ],
+  "overrides": {
+    "data": {
+      "normalization": "global"
+    }
+  }
+}

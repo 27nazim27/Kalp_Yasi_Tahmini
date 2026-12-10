@@ -1,0 +1,11 @@
+{
+  "experiment_id": "E01_primary",
+  "description": "Birincil: 1-9 s, per_lead_dataset, kesin pacing train/val dışı, olası pacing dahil",
+  "phase": "phase3",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "overrides": {}
+}

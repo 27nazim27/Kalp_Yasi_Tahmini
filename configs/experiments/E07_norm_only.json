@@ -1,0 +1,13 @@
+{
+  "experiment_id": "E07_norm_only",
+  "description": "Sağlıklı model (proje adımı 5): yalnız NORM=100 ile eğitim — sonraki aşama, şimdilik devre dışı",
+  "phase": "phase5_disabled",
+  "seeds": [
+    42
+  ],
+  "overrides": {
+    "data": {
+      "subset": "norm_100"
+    }
+  }
+}

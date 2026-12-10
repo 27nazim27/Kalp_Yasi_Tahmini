@@ -1,0 +1,38 @@
+# Veri, model ağırlıkları ve raporlar depoya eklenmez
+data/
+runs/
+reports/
+ornek_kayitlar/
+*.pt
+*.pth
+*.npy
+*.npz
+*.pdf
+*.docx
+
+# Gizli bilgiler
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Node / Next.js
+node_modules/
+.next/
+*.tsbuildinfo
+
+# Sistem
+.DS_Store
+Thumbs.db

@@ -1,0 +1,76 @@
+{
+  "_açıklama": "Tüm deneylerin ortak ayarları. Hiperparametreler önceden sabitlenmiştir; arama YAPILMAZ. Deney dosyaları yalnızca listelenen alanları değiştirir.",
+  "data": {
+    "cohort": "v2",
+    "train_folds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "val_folds": [
+      9
+    ],
+    "test_folds": [
+      10
+    ],
+    "window": "crop8s",
+    "normalization": "per_lead_dataset",
+    "pacing_policy": "exclude_definite",
+    "subset": null,
+    "excluded_ecg_ids": {
+      "12591": "Kullanıcı kararı (2026-11-30): v2 geri alma kuralı R4'ün eşiği veriler incelendikten sonra belirlendiği için birincil analizden çıkarıldı; E08 duyarlılık analizinde kullanılır. Kayıt silinmedi (metadata_v2 ve X_supplement_mv.npy'de duruyor)."
+    }
+  },
+  "model": {
+    "name": "resnet1d",
+    "channels": [
+      64,
+      128,
+      196,
+      256,
+      320
+    ],
+    "kernel": 17,
+    "dropout": 0.2
+  },
+  "optim": {
+    "loss": "l1",
+    "optimizer": "adamw",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "grad_clip_norm": 1.0,
+    "scheduler": "reduce_on_plateau",
+    "scheduler_factor": 0.5,
+    "scheduler_patience": 3,
+    "min_lr": 1e-05
+  },
+  "training": {
+    "batch_size": 256,
+    "max_epochs": 60,
+    "early_stopping_patience": 10,
+    "selection_metric": "val_mae",
+    "amp": false,
+    "seed": 42,
+    "deterministic": true,
+    "num_workers": 0
+  },
+  "resources": {
+    "device": "cuda",
+    "vram_limit_gb": 6.0,
+    "vram_fraction_cap": 0.9,
+    "runs_root": "runs",
+    "min_free_disk_gb": 3.0,
+    "checkpoint_policy": "best_weights_only + last_full (üzerine yazılır)",
+    "max_checkpoint_mb_per_run": 150,
+    "log_every_n_steps": 50
+  },
+  "evaluation": {
+    "test_evaluation_unlocked": false,
+    "_not": "Test fold 10 eğitim kodunda hiç yüklenmez. Değerlendirme ayrı betikle ve kullanıcı onayıyla yapılacaktır."
+  }
+}

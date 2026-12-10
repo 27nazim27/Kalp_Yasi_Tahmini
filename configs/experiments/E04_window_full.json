@@ -1,0 +1,13 @@
+{
+  "experiment_id": "E04_window_full",
+  "description": "Pencere karşılaştırması: 0-10 s (1000 örnek)",
+  "phase": "phase3",
+  "seeds": [
+    42
+  ],
+  "overrides": {
+    "data": {
+      "window": "full"
+    }
+  }
+}

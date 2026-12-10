@@ -1,0 +1,21 @@
+# Kalp Yaşı Tahmini - Python 3.12.1 (Windows 11), doğrulama tarihi: 2026-11-30
+# PyTorch CUDA 12.8 derlemesi (NVIDIA RTX 3050 6GB, sürücü CUDA 13.3) için:
+#   pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cu128
+# GPU olmayan makinede: torch satırındaki '+cu128' son ekini kaldırın (CPU derlemesi).
+# Tam ortam dökümü: reports/env/pip_freeze_full.txt
+
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.16.3
+wfdb==5.3.0
+scikit-learn==1.7.2
+matplotlib==3.10.8
+tqdm==4.67.1
+lifelines==0.30.3
+pyarrow==21.0.0
+torch==2.11.0+cu128
+nbformat==5.11.1
+nbconvert==7.17.2
+ipykernel==7.4.0
+tabulate==0.10.0
+pytest==9.2.0

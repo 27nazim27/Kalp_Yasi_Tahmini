@@ -1,0 +1,13 @@
+{
+  "experiment_id": "E05_sens_possible_excluded",
+  "description": "Duyarlılık: olası pacing de train/val dışı",
+  "phase": "phase3",
+  "seeds": [
+    42
+  ],
+  "overrides": {
+    "data": {
+      "pacing_policy": "exclude_definite_and_possible"
+    }
+  }
+}
